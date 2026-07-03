@@ -1,0 +1,12 @@
+{
+  "name": "emaillist-resend-mailer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "send:test": "node send-test-email.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

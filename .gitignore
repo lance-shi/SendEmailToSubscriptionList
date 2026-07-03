@@ -1,0 +1,4 @@
+.env
+subscriptionslist
+node_modules/
+*.log
